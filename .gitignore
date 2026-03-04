@@ -28,6 +28,11 @@ yarn-error.log*
 # local env files
 .env*.local
 
+# reference files
+yachtera-template_framer_website.html
+BUILD_STATUS.txt
+PRD.txt
+
 # vercel
 .vercel
 
